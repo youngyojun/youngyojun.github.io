@@ -11,7 +11,7 @@
     "build": "corepack pnpm wasm:build && astro build --force"
   },
   "dependencies": {
-    "@astrojs/react": "7.1.2",
+    "@astrojs/react": "7.1.9",
     "@youngyojun/design-tokens": "workspace:*",
     "@youngyojun/ui": "workspace:*",
     "astro": "catalog:",
@@ -20,8 +20,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@types/node": "24.19.2",
-    "@types/react": "19.3.0",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "typescript": "5.9.3"
   }
